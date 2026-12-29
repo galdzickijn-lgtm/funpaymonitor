@@ -8,7 +8,7 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
-URL = "https://funpay.com/lots/455/"   # предметы Standoff 2 (там же голда)
+URL = "https://funpay.com/chips/140/"  # раздел «Золото» Standoff 2
 MIN_PRICE, MAX_PRICE = 0.0050, 0.0060  # € за 1 голду
 MIN_AMOUNT, MAX_AMOUNT = 3000, 5000
 SEEN = Path("seen.json")
@@ -34,12 +34,10 @@ def parse(page):
             continue
         euro = True
         price = number(price_text)
-        amount = number(amount_box.get_text().replace(" ", "").replace(",", ""))
-        desc = row.select_one(".tc-desc-text")
-        title = desc.get_text(" ", strip=True) if desc else ""
-        full = (title + " " + row.get_text(" ", strip=True)).lower()
-        if not any(word in full for word in ("gold", "голд", "золот")):
-            continue
+        digits = re.sub(r"\D", "", amount_box.get_text())
+        amount = int(digits) if digits else None
+        side = row.select_one(".tc-side")
+        title = side.get_text(" ", strip=True) if side else ""
         if price is None or amount is None:
             continue
         if MIN_PRICE <= price <= MAX_PRICE and MIN_AMOUNT <= amount <= MAX_AMOUNT:
@@ -53,6 +51,7 @@ def parse(page):
             })
     if not euro:
         sys.exit("Цены пришли не в евро, проверь выбор валюты")
+    print(f"Всего лотов на странице: {len(rows)}")
     return found
 
 
