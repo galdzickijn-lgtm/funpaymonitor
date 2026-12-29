@@ -3,6 +3,7 @@ import json
 import os
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -120,6 +121,18 @@ def main():
 
     lots = parse(response.text)
     seen = load_seen()
+
+    # Контрольное сообщение отправляется не чаще одного раза в сутки.
+    today_utc = datetime.now(timezone.utc).date().isoformat()
+    heartbeat_key = f"__daily_heartbeat__|{today_utc}"
+    if heartbeat_key not in seen:
+        send("✅ Мониторинг FunPay работает. Проверка страницы выполнена.")
+        seen.add(heartbeat_key)
+        save_seen(seen)
+        print("Контрольное сообщение за сутки отправлено")
+    else:
+        print("Контрольное сообщение за сегодня уже отправлялось")
+
     new_count = 0
 
     for lot in lots:
