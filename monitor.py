@@ -9,7 +9,7 @@ import requests
 from bs4 import BeautifulSoup
 
 URL = "https://funpay.com/chips/140/"  # раздел «Золото» Standoff 2
-MIN_PRICE, MAX_PRICE = 0.0050, 0.0060  # € за 1 голду
+MIN_PRICE, MAX_PRICE = 0.0050, 0.0070  # € за 1 голду
 MIN_AMOUNT, MAX_AMOUNT = 3000, 5000
 SEEN = Path("seen.json")
 
@@ -23,7 +23,7 @@ def parse(page):
     rows = BeautifulSoup(page, "html.parser").select("a.tc-item")
     if not rows:
         sys.exit("Лоты не найдены: FunPay заблокировал запрос или изменил сайт")
-    found, euro = [], False
+    found, euro, prices = [], False, []
     for row in rows:
         price_box = row.select_one(".tc-price")
         amount_box = row.select_one(".tc-amount")
@@ -40,6 +40,8 @@ def parse(page):
         title = side.get_text(" ", strip=True) if side else ""
         if price is None or amount is None:
             continue
+        if MIN_AMOUNT <= amount <= MAX_AMOUNT:
+            prices.append(price)
         if MIN_PRICE <= price <= MAX_PRICE and MIN_AMOUNT <= amount <= MAX_AMOUNT:
             seller = row.select_one(".media-user-name")
             found.append({
@@ -52,6 +54,7 @@ def parse(page):
     if not euro:
         sys.exit("Цены пришли не в евро, проверь выбор валюты")
     print(f"Всего лотов на странице: {len(rows)}")
+    print(f"Самые низкие цены при {MIN_AMOUNT}-{MAX_AMOUNT} шт: {sorted(prices)[:5]}")
     return found
 
 
