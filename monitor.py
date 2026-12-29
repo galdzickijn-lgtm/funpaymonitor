@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 
 URL = "https://funpay.com/chips/140/"  # раздел «Золото» Standoff 2
 MIN_PRICE, MAX_PRICE = 0.0050, 0.0070  # € за 1 голду
-MIN_AMOUNT, MAX_AMOUNT = 2000, 4000
+MIN_AMOUNT, MAX_AMOUNT = 2000, 20000
 SEEN = Path("seen.json")
 
 
