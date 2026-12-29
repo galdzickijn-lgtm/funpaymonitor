@@ -1,14 +1,46 @@
-[
-  "__daily_heartbeat__|2026-12-29",
-  "https://funpay.com/chips/offer?id=15646784-159-140-2615-0|0.0069",
-  "https://funpay.com/chips/offer?id=15646784-159-140-2615-0|0.007",
-  "https://funpay.com/chips/offer?id=15646784-159-140-2616-0|0.0069",
-  "https://funpay.com/chips/offer?id=15646784-159-140-2616-0|0.007",
-  "https://funpay.com/chips/offer?id=16882522-159-140-2615-0|0.0069",
-  "https://funpay.com/chips/offer?id=16882522-159-140-2616-0|0.0069",
-  "https://funpay.com/chips/offer?id=21686599-159-140-2615-0|0.0067",
-  "https://funpay.com/chips/offer?id=22845356-159-140-2616-0|0.007",
-  "https://funpay.com/chips/offer?id=4330687-159-140-2616-0|0.0067",
-  "https://funpay.com/chips/offer?id=9616908-159-140-2615-0|0.0068",
-  "https://funpay.com/chips/offer?id=9616908-159-140-2616-0|0.0068"
-]
+{
+  "__daily_heartbeat__": {
+    "amount": null,
+    "price": 20261229.0
+  },
+  "https://funpay.com/chips/offer?id=15646784-159-140-2615-0": {
+    "amount": 4000,
+    "price": 0.0069
+  },
+  "https://funpay.com/chips/offer?id=15646784-159-140-2616-0": {
+    "amount": 4000,
+    "price": 0.0069
+  },
+  "https://funpay.com/chips/offer?id=16882522-159-140-2615-0": {
+    "amount": 3001,
+    "price": 0.0069
+  },
+  "https://funpay.com/chips/offer?id=16882522-159-140-2616-0": {
+    "amount": 3001,
+    "price": 0.0069
+  },
+  "https://funpay.com/chips/offer?id=21686599-159-140-2615-0": {
+    "amount": null,
+    "price": 0.0067
+  },
+  "https://funpay.com/chips/offer?id=22845356-159-140-2616-0": {
+    "amount": null,
+    "price": 0.007
+  },
+  "https://funpay.com/chips/offer?id=22852481-159-140-2616-0": {
+    "amount": 9100,
+    "price": 0.0069
+  },
+  "https://funpay.com/chips/offer?id=4330687-159-140-2616-0": {
+    "amount": 5555,
+    "price": 0.0067
+  },
+  "https://funpay.com/chips/offer?id=9616908-159-140-2615-0": {
+    "amount": null,
+    "price": 0.0068
+  },
+  "https://funpay.com/chips/offer?id=9616908-159-140-2616-0": {
+    "amount": null,
+    "price": 0.0068
+  }
+}
