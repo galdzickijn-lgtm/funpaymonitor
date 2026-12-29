@@ -2,7 +2,7 @@ name: funpay-monitor
 
 on:
   schedule:
-    - cron: "*/3 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
