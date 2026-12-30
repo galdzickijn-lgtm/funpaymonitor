@@ -23,6 +23,10 @@
     "amount": 4000,
     "price": 0.0069
   },
+  "https://funpay.com/chips/offer?id=19080720-159-140-2616-0": {
+    "amount": 2680,
+    "price": 0.0069
+  },
   "https://funpay.com/chips/offer?id=21686599-159-140-2615-0": {
     "amount": null,
     "price": 0.0067
