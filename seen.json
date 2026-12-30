@@ -3,6 +3,14 @@
     "amount": null,
     "price": 20261229.0
   },
+  "https://funpay.com/chips/offer?id=14116690-159-140-2616-0": {
+    "amount": 4310,
+    "price": 0.0069
+  },
+  "https://funpay.com/chips/offer?id=15201792-159-140-2616-0": {
+    "amount": 12354,
+    "price": 0.0069
+  },
   "https://funpay.com/chips/offer?id=15646784-159-140-2615-0": {
     "amount": 4000,
     "price": 0.007
@@ -37,6 +45,10 @@
   },
   "https://funpay.com/chips/offer?id=22852481-159-140-2616-0": {
     "amount": 9100,
+    "price": 0.0069
+  },
+  "https://funpay.com/chips/offer?id=22861282-159-140-2615-0": {
+    "amount": 3440,
     "price": 0.0069
   },
   "https://funpay.com/chips/offer?id=4330687-159-140-2616-0": {
