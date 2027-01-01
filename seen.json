@@ -51,6 +51,10 @@
     "amount": 2680,
     "price": 0.0069
   },
+  "https://funpay.com/chips/offer?id=20458201-159-140-2615-0": {
+    "amount": 3000,
+    "price": 0.0069
+  },
   "https://funpay.com/chips/offer?id=20997787-159-140-2616-0": {
     "amount": 3165,
     "price": 0.0069
@@ -64,8 +68,12 @@
     "price": 0.0067
   },
   "https://funpay.com/chips/offer?id=22354939-159-140-2615-0": {
-    "amount": 4500,
-    "price": 0.007
+    "amount": 7500,
+    "price": 0.0068
+  },
+  "https://funpay.com/chips/offer?id=22354939-159-140-2616-0": {
+    "amount": 7500,
+    "price": 0.0068
   },
   "https://funpay.com/chips/offer?id=22478959-159-140-2616-0": {
     "amount": 5000,
@@ -94,6 +102,14 @@
   "https://funpay.com/chips/offer?id=4330687-159-140-2616-0": {
     "amount": 5555,
     "price": 0.0067
+  },
+  "https://funpay.com/chips/offer?id=5060939-159-140-2615-0": {
+    "amount": 4000,
+    "price": 0.0069
+  },
+  "https://funpay.com/chips/offer?id=5060939-159-140-2616-0": {
+    "amount": 4000,
+    "price": 0.0069
   },
   "https://funpay.com/chips/offer?id=9616908-159-140-2615-0": {
     "amount": null,
